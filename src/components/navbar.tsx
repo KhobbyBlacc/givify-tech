@@ -27,6 +27,7 @@ const Navbar = () => {
     { name: "Products", href: "#products" },
     { name: "Media", href: "#media" },
     { name: "Contact", href: "#contact" },
+    { name: "Privacy Policy", href: "/privacy-policy" },
   ];
 
   return (
