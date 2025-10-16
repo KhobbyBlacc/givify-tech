@@ -193,7 +193,7 @@ const ServicesSection = () => {
               </h3>
               <p className="text-lg text-white mb-8 max-w-2xl mx-auto leading-relaxed">
                 Join 50+ businesses that have already transformed their operations with our solutions. 
-                Get a free consultation and discover what's possible for your business.
+                Get a free consultation and discover what&apos;s possible for your business.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

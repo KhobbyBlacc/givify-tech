@@ -137,7 +137,7 @@ const AboutSection = () => {
               
               <p className="text-lg text-gray-600 leading-relaxed mb-6">
                 Founded by passionate developers who believe technology should solve real problems, Givify Technologies 
-                has been transforming businesses across Ghana and beyond since 2019. We don't just build software – 
+                has been transforming businesses across Ghana and beyond since 2019. We don&apos;t just build software – 
                 we craft digital experiences that drive growth.
               </p>
               
@@ -156,9 +156,9 @@ const AboutSection = () => {
                   <div>
                     <h4 className="font-semibold text-gray-900 mb-2">Our Success Story</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
-                      "Started as a small team of 2 developers, we've grown to become a trusted partner for businesses 
+                      &ldquo;Started as a small team of 2 developers, we&apos;ve grown to become a trusted partner for businesses 
                       looking to digitize their operations. Our flagship product Givify has processed over $100K in 
-                      donations, helping countless causes across Africa."
+                      donations, helping countless causes across Africa.&rdquo;
                     </p>
                   </div>
                 </div>
@@ -182,8 +182,8 @@ const AboutSection = () => {
                     Our Mission
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
-                    "To democratize technology and make advanced digital solutions accessible to businesses of all sizes. 
-                    We believe every business deserves world-class software that drives real growth and impact."
+                    &ldquo;To democratize technology and make advanced digital solutions accessible to businesses of all sizes. 
+                    We believe every business deserves world-class software that drives real growth and impact.&rdquo;
                   </p>
                 </div>
               </div>
